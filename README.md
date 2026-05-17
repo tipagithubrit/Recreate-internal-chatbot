@@ -300,9 +300,9 @@ Admins can view all logs filtered by type (chat / login) in the Admin Panel.
 
 ## 🙋 Author
 
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
+- Karan Singh Mehra
+- GitHub:([https://github.com/tipagithubrit)
+
 
 ---
 
