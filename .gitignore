@@ -1,4 +1,4 @@
-# Python-generated files
+# Python
 __pycache__/
 *.py[oc]
 build/
@@ -8,7 +8,20 @@ wheels/
 
 # Virtual environments
 .venv
-.idea/ 
+.idea/
 *.lock
-resources/vectorstore
+
+# Environment variables (NEVER push this)
 .env
+
+# ChromaDB vector store (too large, rebuild with ingest.py)
+chroma_db/
+
+# Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Project specific
+resources/vectorstore
+.python-version
